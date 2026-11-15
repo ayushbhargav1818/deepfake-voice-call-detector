@@ -1,0 +1,23 @@
+.pytest_cache/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.DS_Store
+# datasets and trained models are large; keep them out of git
+data/raw/*
+!data/raw/real/
+!data/raw/fake/
+data/raw/real/*
+data/raw/fake/*
+!data/raw/real/.gitkeep
+!data/raw/fake/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+models/*.joblib
+!models/.gitkeep
+*.wav
+*.mp3
+*.flac
