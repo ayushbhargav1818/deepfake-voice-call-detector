@@ -21,3 +21,4 @@ models/*.joblib
 *.wav
 *.mp3
 *.flac
+data/cloud_scan_history.json
